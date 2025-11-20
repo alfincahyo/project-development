@@ -1,29 +1,35 @@
 # Project Development Test – Indofood  
 **Developer:** Alfin Cahyo Wibisono  
 **Stack:** Laravel 12, PHP  
-**Libraries:** jQuery, ApexCharts, Bootstrap 5, html5-qrcode
+**Libraries:** jQuery, ApexCharts, Bootstrap 5, html5-qrcode  
+**Additional Feature:** Email Notification via SMTP
 
 ---
 
 ## 📌 Deskripsi Proyek
 Project ini dibuat sebagai bagian dari pengumpulan tugas untuk proses rekrutmen **Project Development – Indofood**.  
-Aplikasi dikembangkan menggunakan *framework* Laravel 12 dengan tambahan beberapa library front-end untuk mendukung visualisasi data, scanning barcode, serta tampilan antarmuka yang modern dan responsif.
+Aplikasi dikembangkan menggunakan Laravel 12 dengan integrasi beberapa library front-end untuk visualisasi data, scanning barcode, notifikasi email, dan tampilan responsif.
 
 ---
 
 ## 🚀 Fitur Utama
 
 ### 1. 📊 Visualisasi Data (ApexCharts)
-- Menampilkan data dalam bentuk grafik interaktif.
-- Mendukung line chart, bar chart, dan update dinamis dari backend.
+- Menampilkan data dalam grafik interaktif.
+- Mendukung update dinamis dari backend.
 
-### 2. 📷 Barcode Scanner (html5-qrcode)
-- Fitur untuk melakukan pemindaian barcode/QR code langsung dari kamera.
-- Hasil scan dapat diproses sebagai input atau validasi.
+### 2. 📷 Barcode & QR Scanner (html5-qrcode)
+- Melakukan pemindaian barcode/QR code langsung dari kamera perangkat.
+- Hasil scan diproses sebagai input atau validasi data.
 
-### 3. 🎨 Tampilan Responsif (Bootstrap 5)
-- Menggunakan komponen Bootstrap untuk form, card, alert, dan layout.
-- Mendukung tampilan mobile & desktop.
+### 3. ✉️ Notifikasi Email via SMTP
+- Mengirimkan email menggunakan konfigurasi SMTP.
+- Menggunakan Blade template HTML modern (Bootstrap-based).
+- Email dapat dipicu dari aksi tertentu di aplikasi (misalnya submit form, proses validasi, dan lainnya).
+
+### 4. 🎨 Tampilan Responsif (Bootstrap 5)
+- Menggunakan komponen Bootstrap untuk tampilan UI.
+- Mendukung tampilan mobile dan desktop.
 
 ---
 
@@ -32,6 +38,7 @@ Aplikasi dikembangkan menggunakan *framework* Laravel 12 dengan tambahan beberap
 ### Backend
 - **Laravel 12**
 - **PHP 8+**
+- **SMTP Mail (Mailtrap / Gmail / cPanel SMTP / lainnya)**
 
 ### Frontend
 - **Bootstrap 5**
@@ -47,6 +54,3 @@ Aplikasi dikembangkan menggunakan *framework* Laravel 12 dengan tambahan beberap
 ```bash
 git clone https://github.com/your-repo/project-indofood.git
 cd project-indofood
-
----
-
